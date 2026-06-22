@@ -1,0 +1,10 @@
+# Transcript  call_id=insurance_question-fc31da73  scenario=insurance_question
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.585] PATIENT: Hey there, thanks for calling in. I’m here and listening. What would you like to talk about today?
+[00:06.970] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+[00:08.591] PATIENT: Hi, I need to check if you take Aetna for a new patient before I book anything.
+[00:33.212] AGENT: I can help with that. I do not have insurance acceptance details here. I can still help you set up a patient profile or I can document your question for the clinic team to review. They will get back to you as soon as they can.
+[00:35.319] PATIENT: Okay, that makes sense. It’s Aetna PPO, and I’m a new patient. Could you send it to the clinic team to confirm, or tell me the best way to verify before I schedule?
+[01:00.825] AGENT: I'll document that for the clinic team to confirm. I'll connect you to our clinic support team. Please stand on the line. Connecting you to a representative. Please wait. Okay.

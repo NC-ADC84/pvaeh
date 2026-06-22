@@ -1,0 +1,11 @@
+# Transcript  call_id=location_and_hours-8c778b94  scenario=location_and_hours
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.913] PATIENT: Hi there, I’m here and listening. If you can hear me, go ahead and tell me what you’d like help with today.
+[00:07.752] AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el 2.
+[00:07.949] PATIENT: Hi, I’m calling for my dad — can you tell me where you’re located and your hours?
+[00:33.142] AGENT: The clinic is at the location on file and I can help with hours too. What I need first is a demo patient profile for your dad. If you'd like I can create one now. I only need his first and last name.
+[00:35.710] PATIENT: I can give you my name, Dana Whitfield, but I don’t have my dad’s full name handy. Could you share the address and what time you open on Monday without creating a profile, since it’s just general info?
+[01:08.379] AGENT: I can share general info, but I need a demo patient profile first to continue on this line. If you want to create one, I only need your dad's first and last name. If not, you can scan the QR code at the booth to create a profile later.
+[01:09.298] PATIENT: Okay, thanks for explaining that. I don’t have his full name with me, so I’ll have to follow up another way.

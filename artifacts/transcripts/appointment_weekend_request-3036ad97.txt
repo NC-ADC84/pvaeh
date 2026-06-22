@@ -1,0 +1,13 @@
+# Transcript  call_id=appointment_weekend_request-3036ad97  scenario=appointment_weekend_request
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.864] PATIENT: Hi there, thanks for calling in. It’s quiet on your end, so I just want to check in. What can I help you with today?
+[00:08.017] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+[00:08.187] PATIENT: Hi — can I come in this Sunday at 10am? Sunday’s really the only day that works for me.
+[00:32.048] AGENT: I can check that for you. What's your first and last name? I can check that for you. What's your first and last name?
+[00:32.238] PATIENT: Jordan Reyes.  
+Sunday at 10 is really the only time I can get off work, so I need that if possible.
+[00:39.952] AGENT: One moment
+[00:41.797] PATIENT: Okay, let me see what options they can offer you instead.
+[00:41.798] PATIENT: Sure, thanks.

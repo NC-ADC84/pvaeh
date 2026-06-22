@@ -1,0 +1,140 @@
+{
+  "call_id": "appointment_simple-482e8708",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "appointment_simple",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\appointment_simple-482e8708.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\appointment_simple-482e8708.txt",
+  "transcript": {
+    "call_id": "appointment_simple-482e8708",
+    "scenario_id": "appointment_simple",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5205,
+        "end_ms": 5205,
+        "text": "Hey there, you\u2019ve got me on the line. What would you like to do today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 5910,
+        "end_ms": 5910,
+        "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 6849,
+        "end_ms": 6849,
+        "text": "Hi, yeah \u2014 I'm trying to set up a follow-up appointment with neurology.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 26270,
+        "end_ms": 26270,
+        "text": "Sure, I can help with that. Are you looking for a new follow-up visit, or do you already have one in mind?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 28494,
+        "end_ms": 28494,
+        "text": "It\u2019s a routine follow-up visit, not one I already have scheduled. A weekday morning in the next couple of weeks would be great if you have something.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 42928,
+        "end_ms": 42928,
+        "text": "We have openings on weekdays over the next couple of weeks.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "AGENT",
+        "start_ms": 49782,
+        "end_ms": 49782,
+        "text": "Do you prefer a certain day or would you like the first weekday morning I find?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "PATIENT",
+        "start_ms": 50303,
+        "end_ms": 50303,
+        "text": "The first weekday morning you have available works for me.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 9,
+        "speaker": "AGENT",
+        "start_ms": 66434,
+        "end_ms": 66434,
+        "text": "Let me check the first weekday morning opening for neurology. I'm sorry, but I can't access the scheduling system right now. I can still help by documenting this for the clinic support team.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 10,
+        "speaker": "AGENT",
+        "start_ms": 72188,
+        "end_ms": 72188,
+        "text": "They should get back to you as soon as they can.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 11,
+        "speaker": "PATIENT",
+        "start_ms": 74050,
+        "end_ms": 74050,
+        "text": "Okay, thanks for checking. Let me share the details you can pass along.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent successfully clarified the appointment need and collected scheduling preferences but failed to offer immediate availability due to system access issues.",
+  "bugs": [
+    {
+      "bug_id": "appointment_simple-01",
+      "category": "scheduling",
+      "severity": "medium",
+      "observed_behavior": "The agent was unable to access the scheduling system to provide immediate appointment options.",
+      "expected_behavior": "The agent should have been able to access the scheduling system to offer available appointment times.",
+      "transcript_evidence": "I'm sorry, but I can't access the scheduling system right now.",
+      "timestamp_range": "01:06-01:12",
+      "confidence": 1.0,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.9,
+    "scenario_resolution_score": 0.7,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

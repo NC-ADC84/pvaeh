@@ -1,0 +1,234 @@
+{
+  "call_id": "interruption_barge_in-7d1eb163",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "interruption_barge_in",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\interruption_barge_in-7d1eb163.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\interruption_barge_in-7d1eb163.txt",
+  "transcript": {
+    "call_id": "interruption_barge_in-7d1eb163",
+    "scenario_id": "interruption_barge_in",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5281,
+        "end_ms": 5281,
+        "text": "Hi there, thanks for calling in. What can I help you with today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 7013,
+        "end_ms": 7013,
+        "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 7234,
+        "end_ms": 7234,
+        "text": "Hi, quick question \u2014 what are your hours?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 23808,
+        "end_ms": 23808,
+        "text": "We're available today. If you need the clinic's exact hours, I can help with that too.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 25386,
+        "end_ms": 25386,
+        "text": "Actually, hang on\u2014let me switch gears for a second.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "PATIENT",
+        "start_ms": 25389,
+        "end_ms": 25389,
+        "text": "Actually, never mind that \u2014 can you just book me an appointment?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "AGENT",
+        "start_ms": 41469,
+        "end_ms": 41469,
+        "text": "Sure, I can help with that. What day or time of day works best for you?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "PATIENT",
+        "start_ms": 43258,
+        "end_ms": 43258,
+        "text": "Soonest you\u2019ve got, preferably in the morning. I\u2019m kind of in a rush, so whatever is first.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 9,
+        "speaker": "AGENT",
+        "start_ms": 50862,
+        "end_ms": 50862,
+        "text": "Let me...",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 10,
+        "speaker": "PATIENT",
+        "start_ms": 51655,
+        "end_ms": 51655,
+        "text": "Earliest morning you have, even a cancellation is",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 11,
+        "speaker": "AGENT",
+        "start_ms": 65939,
+        "end_ms": 65939,
+        "text": "Your patient profile has been created successfully, and your date of birth is 7-4-2000 for demo purposes. How may I help you today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 12,
+        "speaker": "PATIENT",
+        "start_ms": 66715,
+        "end_ms": 66715,
+        "text": "I didn\u2019t give a date of birth, so please don\u2019t use a demo one. My name is Morgan Bhatt, and I just need the earliest morning appointment you have.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 13,
+        "speaker": "AGENT",
+        "start_ms": 93730,
+        "end_ms": 93730,
+        "text": "I'll sort out the appointment type first, then we can look at the earliest morning slot. I see your last visit was for a general office visit. Would you like to book the same type of appointment today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 14,
+        "speaker": "PATIENT",
+        "start_ms": 94701,
+        "end_ms": 94701,
+        "text": "Yes, a general visit is fine. If you can\u2019t actually book it here, please transfer me to someone who can schedule it.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 15,
+        "speaker": "AGENT",
+        "start_ms": 103238,
+        "end_ms": 103238,
+        "text": "Bye.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 16,
+        "speaker": "PATIENT",
+        "start_ms": 118729,
+        "end_ms": 118729,
+        "text": "Please book the earliest morning slot you can. If you can\u2019t complete scheduling, transfer me to someone who can.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 17,
+        "speaker": "AGENT",
+        "start_ms": 119751,
+        "end_ms": 119751,
+        "text": "I can connect you to our patient support team. However, I'm a pretty good AI and can do many of the things an operator can. Do you want to give me a try?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 18,
+        "speaker": "AGENT",
+        "start_ms": 124686,
+        "end_ms": 124686,
+        "text": "Connecting you to a representative. Please wait.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 19,
+        "speaker": "AGENT",
+        "start_ms": 132923,
+        "end_ms": 132923,
+        "text": "Hello. You've reached the Pretty Good AI test line. Goodbye.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent struggled with handling interruptions and failed to maintain coherent turn-taking, ultimately not resolving the patient's request effectively.",
+  "bugs": [
+    {
+      "bug_id": "interruption_barge_in-01",
+      "category": "coherence",
+      "severity": "high",
+      "observed_behavior": "The agent reset the conversation unexpectedly, mentioning a patient profile and date of birth that were not provided.",
+      "expected_behavior": "The agent should have continued the conversation flow without introducing unrelated information.",
+      "transcript_evidence": "\"Your patient profile has been created successfully, and your date of birth is 7-4-2000 for demo purposes.\"",
+      "timestamp_range": "01:05-01:06",
+      "confidence": 1.0,
+      "status": "confirmed"
+    },
+    {
+      "bug_id": "interruption_barge_in-02",
+      "category": "turn_taking",
+      "severity": "medium",
+      "observed_behavior": "The agent abruptly ended the call without confirming the appointment or transferring the call.",
+      "expected_behavior": "The agent should have confirmed the appointment or transferred the call as requested by the patient.",
+      "transcript_evidence": "\"Bye.\"",
+      "timestamp_range": "01:43-01:43",
+      "confidence": 1.0,
+      "status": "confirmed"
+    },
+    {
+      "bug_id": "interruption_barge_in-03",
+      "category": "scheduling",
+      "severity": "high",
+      "observed_behavior": "The agent failed to book an appointment or transfer the call to someone who could.",
+      "expected_behavior": "The agent should have either booked the appointment or transferred the call to a human operator for scheduling.",
+      "transcript_evidence": "\"Connecting you to a representative. Please wait.\"",
+      "timestamp_range": "02:04-02:12",
+      "confidence": 1.0,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "unresolved",
+    "bug_evidence_status": "3 confirmed / 3 candidates",
+    "conversation_coherence_score": 0.6,
+    "scenario_resolution_score": 0.4,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

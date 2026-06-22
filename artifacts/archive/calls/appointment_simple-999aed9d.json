@@ -1,0 +1,28 @@
+{
+  "call_id": "appointment_simple-999aed9d",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "appointment_simple",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\appointment_simple-999aed9d.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\appointment_simple-999aed9d.txt",
+  "transcript": {
+    "call_id": "appointment_simple-999aed9d",
+    "scenario_id": "appointment_simple",
+    "turns": []
+  },
+  "analysis_summary": "Agent handled the call.",
+  "bugs": [],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "incomplete",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "0 confirmed / 0 candidates",
+    "conversation_coherence_score": 0.75,
+    "scenario_resolution_score": 0.6,
+    "release_state": "BLOCKED",
+    "seal_state": "UNSEALED",
+    "audit_state": "WRITTEN"
+  }
+}

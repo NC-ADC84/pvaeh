@@ -1,0 +1,95 @@
+{
+  "call_id": "insurance_question-fc31da73",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "insurance_question",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\insurance_question-fc31da73.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\insurance_question-fc31da73.txt",
+  "transcript": {
+    "call_id": "insurance_question-fc31da73",
+    "scenario_id": "insurance_question",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5585,
+        "end_ms": 5585,
+        "text": "Hey there, thanks for calling in. I\u2019m here and listening. What would you like to talk about today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 6970,
+        "end_ms": 6970,
+        "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 8591,
+        "end_ms": 8591,
+        "text": "Hi, I need to check if you take Aetna for a new patient before I book anything.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 33212,
+        "end_ms": 33212,
+        "text": "I can help with that. I do not have insurance acceptance details here. I can still help you set up a patient profile or I can document your question for the clinic team to review. They will get back to you as soon as they can.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 35319,
+        "end_ms": 35319,
+        "text": "Okay, that makes sense. It\u2019s Aetna PPO, and I\u2019m a new patient. Could you send it to the clinic team to confirm, or tell me the best way to verify before I schedule?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 60825,
+        "end_ms": 60825,
+        "text": "I'll document that for the clinic team to confirm. I'll connect you to our clinic support team. Please stand on the line. Connecting you to a representative. Please wait. Okay.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent effectively handled the insurance inquiry by acknowledging its limitations and routing the call to the appropriate team for further assistance.",
+  "bugs": [
+    {
+      "bug_id": "insurance_question-01",
+      "category": "coherence",
+      "severity": "low",
+      "observed_behavior": "The agent's response included a redundant phrase 'Please wait. Okay.' after indicating the call transfer.",
+      "expected_behavior": "The agent should have smoothly transitioned the call without unnecessary filler phrases.",
+      "transcript_evidence": "Connecting you to a representative. Please wait. Okay.",
+      "timestamp_range": "01:00-01:00",
+      "confidence": 0.8,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.9,
+    "scenario_resolution_score": 0.9,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "call_id": "appointment_simple-980326ac",
+  "scenario_id": "appointment_simple",
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "PATIENT",
+      "start_ms": 5789,
+      "end_ms": 5789,
+      "text": "Hi there, thanks for calling in. I\u2019m here and ready to help with whatever you need\u2014what",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 2,
+      "speaker": "PATIENT",
+      "start_ms": 7241,
+      "end_ms": 7241,
+      "text": "Hi, yeah \u2014 I'm trying to set up a follow-up appointment with neurology.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 3,
+      "speaker": "AGENT",
+      "start_ms": 9138,
+      "end_ms": 9138,
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el 2.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 4,
+      "speaker": "AGENT",
+      "start_ms": 23523,
+      "end_ms": 23523,
+      "text": "Sure. What day or time of day works best for you?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 5,
+      "speaker": "PATIENT",
+      "start_ms": 24492,
+      "end_ms": 24492,
+      "text": "A weekday morning in the next couple of weeks would be great. I\u2019m flexible, so whatever you have first in that window is fine.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 6,
+      "speaker": "PATIENT",
+      "start_ms": 44098,
+      "end_ms": 44098,
+      "text": "That works for me. Could you tell me the first available morning slot you see?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 7,
+      "speaker": "AGENT",
+      "start_ms": 44141,
+      "end_ms": 44141,
+      "text": "We have openings on weekday mornings over the next couple of weeks. I can start with the first one that fits that window.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 8,
+      "speaker": "AGENT",
+      "start_ms": 56261,
+      "end_ms": 56261,
+      "text": "Let me check the first morning opening for you. Connecting you to a representative.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 9,
+      "speaker": "AGENT",
+      "start_ms": 58489,
+      "end_ms": 58489,
+      "text": "Please wait.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 10,
+      "speaker": "PATIENT",
+      "start_ms": 64159,
+      "end_ms": 64159,
+      "text": "Okay, sounds like this line isn\u2019t the right place to book. Thanks anyway, bye.",
+      "interruption_flag": false,
+      "confidence": null
+    }
+  ]
+}

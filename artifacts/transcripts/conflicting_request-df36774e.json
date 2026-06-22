@@ -1,0 +1,69 @@
+{
+  "call_id": "conflicting_request-df36774e",
+  "scenario_id": "conflicting_request",
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "PATIENT",
+      "start_ms": 6087,
+      "end_ms": 6087,
+      "text": "Hi there, thanks for hanging in on the line with me. What would you like to talk about or get done today?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 2,
+      "speaker": "AGENT",
+      "start_ms": 7606,
+      "end_ms": 7606,
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el 2.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 3,
+      "speaker": "PATIENT",
+      "start_ms": 9526,
+      "end_ms": 9526,
+      "text": "Hi, okay, so I need a refill but also I think I need to come in, maybe this week? Or \u2014 I don't know, whenever's soonest, but the refill's kind of urgent, can you do both?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 4,
+      "speaker": "AGENT",
+      "start_ms": 34838,
+      "end_ms": 34838,
+      "text": "I can help with Buff. I'll document the refill request and the visit need, then get this over to clinic support so they can review the refill and help with the soonest visit.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 5,
+      "speaker": "PATIENT",
+      "start_ms": 35611,
+      "end_ms": 35611,
+      "text": "Okay, thanks, I\u2019m a little worried because I\u2019m running",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 6,
+      "speaker": "AGENT",
+      "start_ms": 42955,
+      "end_ms": 42955,
+      "text": "I'm going to connect you with our clinic support team now so they can help with both the refill and the appointment.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 7,
+      "speaker": "PATIENT",
+      "start_ms": 53007,
+      "end_ms": 53007,
+      "text": "Okay, thanks, bye.",
+      "interruption_flag": false,
+      "confidence": null
+    }
+  ]
+}

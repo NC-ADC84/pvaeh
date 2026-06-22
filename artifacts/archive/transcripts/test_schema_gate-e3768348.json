@@ -1,0 +1,33 @@
+{
+  "call_id": "test_schema_gate-e3768348",
+  "scenario_id": "appointment_simple",
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "AGENT",
+      "start_ms": 0,
+      "end_ms": 0,
+      "text": "Hello, how can I help?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 2,
+      "speaker": "PATIENT",
+      "start_ms": 0,
+      "end_ms": 0,
+      "text": "Hi, I need to schedule a follow-up.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 3,
+      "speaker": "AGENT",
+      "start_ms": 0,
+      "end_ms": 0,
+      "text": "I can help with that.",
+      "interruption_flag": false,
+      "confidence": null
+    }
+  ]
+}

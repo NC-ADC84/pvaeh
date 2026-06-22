@@ -1,0 +1,69 @@
+{
+  "call_id": "location_and_hours-8c778b94",
+  "scenario_id": "location_and_hours",
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "PATIENT",
+      "start_ms": 5913,
+      "end_ms": 5913,
+      "text": "Hi there, I\u2019m here and listening. If you can hear me, go ahead and tell me what you\u2019d like help with today.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 2,
+      "speaker": "AGENT",
+      "start_ms": 7752,
+      "end_ms": 7752,
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el 2.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 3,
+      "speaker": "PATIENT",
+      "start_ms": 7949,
+      "end_ms": 7949,
+      "text": "Hi, I\u2019m calling for my dad \u2014 can you tell me where you\u2019re located and your hours?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 4,
+      "speaker": "AGENT",
+      "start_ms": 33142,
+      "end_ms": 33142,
+      "text": "The clinic is at the location on file and I can help with hours too. What I need first is a demo patient profile for your dad. If you'd like I can create one now. I only need his first and last name.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 5,
+      "speaker": "PATIENT",
+      "start_ms": 35710,
+      "end_ms": 35710,
+      "text": "I can give you my name, Dana Whitfield, but I don\u2019t have my dad\u2019s full name handy. Could you share the address and what time you open on Monday without creating a profile, since it\u2019s just general info?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 6,
+      "speaker": "AGENT",
+      "start_ms": 68379,
+      "end_ms": 68379,
+      "text": "I can share general info, but I need a demo patient profile first to continue on this line. If you want to create one, I only need your dad's first and last name. If not, you can scan the QR code at the booth to create a profile later.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 7,
+      "speaker": "PATIENT",
+      "start_ms": 69298,
+      "end_ms": 69298,
+      "text": "Okay, thanks for explaining that. I don\u2019t have his full name with me, so I\u2019ll have to follow up another way.",
+      "interruption_flag": false,
+      "confidence": null
+    }
+  ]
+}

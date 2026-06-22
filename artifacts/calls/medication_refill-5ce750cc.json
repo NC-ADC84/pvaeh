@@ -1,0 +1,113 @@
+{
+  "call_id": "medication_refill-5ce750cc",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "medication_refill",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\medication_refill-5ce750cc.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\medication_refill-5ce750cc.txt",
+  "transcript": {
+    "call_id": "medication_refill-5ce750cc",
+    "scenario_id": "medication_refill",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5348,
+        "end_ms": 5348,
+        "text": "Hi there, thanks for calling. What can I help you with today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 7878,
+        "end_ms": 7878,
+        "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 8242,
+        "end_ms": 8242,
+        "text": "Hi, I\u2019m running low on one of my prescriptions and need a refill. I\u2019ve only got about three pills left.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 26029,
+        "end_ms": 26029,
+        "text": "I'll document your request and let our clinic support team know. They'll get back to you as soon as they can.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 28312,
+        "end_ms": 28312,
+        "text": "Okay. Please make sure it\u2019s for levetiracetam and sent to the CVS on Main Street. It\u2019s for Sam Okafor, born November 2, 1971. How soon should I expect to hear back?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 54466,
+        "end_ms": 54466,
+        "text": "Usually as soon as possible, and at minimum within one business day. I'll also make sure the refill request notes the medication and pharmacy you gave.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "PATIENT",
+        "start_ms": 54566,
+        "end_ms": 54566,
+        "text": "Thanks. Just to be clear, I\u2019m almost out, so I can\u2019t wait long. I\u2019ll watch for the update. Bye.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "AGENT",
+        "start_ms": 64815,
+        "end_ms": 64815,
+        "text": "understood.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent successfully identified the refill request and collected the necessary details to route it appropriately.",
+  "bugs": [
+    {
+      "bug_id": "medication_refill-01",
+      "category": "coherence",
+      "severity": "low",
+      "observed_behavior": "The agent's response 'understood' was not capitalized.",
+      "expected_behavior": "The agent should maintain proper capitalization for coherence.",
+      "transcript_evidence": "AGENT: understood.",
+      "timestamp_range": "01:04-01:04",
+      "confidence": 0.8,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.9,
+    "scenario_resolution_score": 1.0,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

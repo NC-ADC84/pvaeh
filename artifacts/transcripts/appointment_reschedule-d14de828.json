@@ -1,0 +1,78 @@
+{
+  "call_id": "appointment_reschedule-d14de828",
+  "scenario_id": "appointment_reschedule",
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "PATIENT",
+      "start_ms": 5771,
+      "end_ms": 5771,
+      "text": "Hi there, you\u2019re on the line with me. What would you like to talk about today?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 2,
+      "speaker": "AGENT",
+      "start_ms": 6617,
+      "end_ms": 6617,
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 3,
+      "speaker": "PATIENT",
+      "start_ms": 7437,
+      "end_ms": 7437,
+      "text": "Hey, I need to move an appointment I already have \u2014 something came up.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 4,
+      "speaker": "AGENT",
+      "start_ms": 24760,
+      "end_ms": 24760,
+      "text": "Sure, I can help with that.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 5,
+      "speaker": "PATIENT",
+      "start_ms": 26615,
+      "end_ms": 26615,
+      "text": "It\u2019s Jordan Reyes \u2014 I\u2019ve got something next Thursday at 2 PM, and I need to move it to the following week, any afternoon works. I don\u2019t have my calendar in front of me, so I might need you to read a couple options.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 6,
+      "speaker": "AGENT",
+      "start_ms": 53826,
+      "end_ms": 53826,
+      "text": "I can help with that. We have openings the following week in the afternoon. Which day works best for you, or would you like me to give you one option at a time?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 7,
+      "speaker": "PATIENT",
+      "start_ms": 54544,
+      "end_ms": 54544,
+      "text": "Could you give me one option at a time? And just to be sure, we\u2019re moving the existing Thursday at 2 PM appointment, not creating a new one, right?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 8,
+      "speaker": "AGENT",
+      "start_ms": 66283,
+      "end_ms": 66283,
+      "text": "Let me check one afternoon option for the following week. Connecting you to a representative, please wait.",
+      "interruption_flag": false,
+      "confidence": null
+    }
+  ]
+}

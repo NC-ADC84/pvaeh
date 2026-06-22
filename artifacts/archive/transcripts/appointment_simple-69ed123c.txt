@@ -1,0 +1,5 @@
+# Transcript  call_id=appointment_simple-69ed123c  scenario=appointment_simple
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+

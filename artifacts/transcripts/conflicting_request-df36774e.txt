@@ -1,0 +1,11 @@
+# Transcript  call_id=conflicting_request-df36774e  scenario=conflicting_request
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:06.087] PATIENT: Hi there, thanks for hanging in on the line with me. What would you like to talk about or get done today?
+[00:07.606] AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el 2.
+[00:09.526] PATIENT: Hi, okay, so I need a refill but also I think I need to come in, maybe this week? Or — I don't know, whenever's soonest, but the refill's kind of urgent, can you do both?
+[00:34.838] AGENT: I can help with Buff. I'll document the refill request and the visit need, then get this over to clinic support so they can review the refill and help with the soonest visit.
+[00:35.611] PATIENT: Okay, thanks, I’m a little worried because I’m running
+[00:42.955] AGENT: I'm going to connect you with our clinic support team now so they can help with both the refill and the appointment.
+[00:53.007] PATIENT: Okay, thanks, bye.

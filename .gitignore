@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Keep the artifacts folders but ignore their generated contents by default.
+# Comment these out (or git add -f) the calls/transcripts/recordings you want to submit.
+artifacts/audit/*
+!artifacts/**/.gitkeep
+
+# Runtime / debug logs
+*.log
+ngrok.log
+server.log
+server.err

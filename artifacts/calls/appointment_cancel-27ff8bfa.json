@@ -1,0 +1,104 @@
+{
+  "call_id": "appointment_cancel-27ff8bfa",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "appointment_cancel",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\appointment_cancel-27ff8bfa.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\appointment_cancel-27ff8bfa.txt",
+  "transcript": {
+    "call_id": "appointment_cancel-27ff8bfa",
+    "scenario_id": "appointment_cancel",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5794,
+        "end_ms": 5794,
+        "text": "Hi there. I\u2019m here with you. What would you like to do today\u2014chat, get help with something, or just talk something through?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 7803,
+        "end_ms": 7803,
+        "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 8104,
+        "end_ms": 8104,
+        "text": "I\u2019ll hold for an agent, please.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 31464,
+        "end_ms": 31464,
+        "text": "Understood you want to speak with someone else, but I have the same level of access as the supervisor and can assist with all your needs. If you still want a person, I'll connect you to our clinic support team. Please stay on the line.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "AGENT",
+        "start_ms": 33643,
+        "end_ms": 33643,
+        "text": "connecting you to a representative. Please wait.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 38854,
+        "end_ms": 38854,
+        "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "PATIENT",
+        "start_ms": 39265,
+        "end_ms": 39265,
+        "text": "Okay, thanks, bye.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent failed to address the patient's goal of canceling an appointment and prematurely ended the call.",
+  "bugs": [
+    {
+      "bug_id": "appointment_cancel-01",
+      "category": "coherence",
+      "severity": "high",
+      "observed_behavior": "The agent did not verify the patient's intent to cancel an appointment and ended the call abruptly.",
+      "expected_behavior": "The agent should have asked for confirmation of the cancellation intent and guided the patient through the cancellation process.",
+      "transcript_evidence": "AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.",
+      "timestamp_range": "00:38-00:39",
+      "confidence": 1.0,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "unresolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.7,
+    "scenario_resolution_score": 0.0,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

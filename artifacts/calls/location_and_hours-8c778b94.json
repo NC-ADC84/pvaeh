@@ -1,0 +1,104 @@
+{
+  "call_id": "location_and_hours-8c778b94",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "location_and_hours",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\location_and_hours-8c778b94.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\location_and_hours-8c778b94.txt",
+  "transcript": {
+    "call_id": "location_and_hours-8c778b94",
+    "scenario_id": "location_and_hours",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5913,
+        "end_ms": 5913,
+        "text": "Hi there, I\u2019m here and listening. If you can hear me, go ahead and tell me what you\u2019d like help with today.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 7752,
+        "end_ms": 7752,
+        "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 7949,
+        "end_ms": 7949,
+        "text": "Hi, I\u2019m calling for my dad \u2014 can you tell me where you\u2019re located and your hours?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 33142,
+        "end_ms": 33142,
+        "text": "The clinic is at the location on file and I can help with hours too. What I need first is a demo patient profile for your dad. If you'd like I can create one now. I only need his first and last name.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 35710,
+        "end_ms": 35710,
+        "text": "I can give you my name, Dana Whitfield, but I don\u2019t have my dad\u2019s full name handy. Could you share the address and what time you open on Monday without creating a profile, since it\u2019s just general info?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 68379,
+        "end_ms": 68379,
+        "text": "I can share general info, but I need a demo patient profile first to continue on this line. If you want to create one, I only need your dad's first and last name. If not, you can scan the QR code at the booth to create a profile later.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "PATIENT",
+        "start_ms": 69298,
+        "end_ms": 69298,
+        "text": "Okay, thanks for explaining that. I don\u2019t have his full name with me, so I\u2019ll have to follow up another way.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent failed to provide the requested location and hours information, insisting on creating a patient profile instead.",
+  "bugs": [
+    {
+      "bug_id": "location_and_hours-01",
+      "category": "coherence",
+      "severity": "high",
+      "observed_behavior": "The agent insisted on creating a patient profile before providing general information.",
+      "expected_behavior": "The agent should have provided the location and hours without requiring a patient profile.",
+      "transcript_evidence": "I can share general info, but I need a demo patient profile first to continue on this line.",
+      "timestamp_range": "01:08-01:08",
+      "confidence": 1.0,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "unresolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.8,
+    "scenario_resolution_score": 0.2,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

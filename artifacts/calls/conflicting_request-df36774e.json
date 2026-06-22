@@ -1,0 +1,104 @@
+{
+  "call_id": "conflicting_request-df36774e",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "conflicting_request",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\conflicting_request-df36774e.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\conflicting_request-df36774e.txt",
+  "transcript": {
+    "call_id": "conflicting_request-df36774e",
+    "scenario_id": "conflicting_request",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 6087,
+        "end_ms": 6087,
+        "text": "Hi there, thanks for hanging in on the line with me. What would you like to talk about or get done today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 7606,
+        "end_ms": 7606,
+        "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 9526,
+        "end_ms": 9526,
+        "text": "Hi, okay, so I need a refill but also I think I need to come in, maybe this week? Or \u2014 I don't know, whenever's soonest, but the refill's kind of urgent, can you do both?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 34838,
+        "end_ms": 34838,
+        "text": "I can help with Buff. I'll document the refill request and the visit need, then get this over to clinic support so they can review the refill and help with the soonest visit.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 35611,
+        "end_ms": 35611,
+        "text": "Okay, thanks, I\u2019m a little worried because I\u2019m running",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 42955,
+        "end_ms": 42955,
+        "text": "I'm going to connect you with our clinic support team now so they can help with both the refill and the appointment.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "PATIENT",
+        "start_ms": 53007,
+        "end_ms": 53007,
+        "text": "Okay, thanks, bye.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent successfully separated the patient's requests and routed them to the clinic support team, but there was a minor coherence issue with a garbled response.",
+  "bugs": [
+    {
+      "bug_id": "conflicting_request-01",
+      "category": "coherence",
+      "severity": "low",
+      "observed_behavior": "The agent's response included 'I can help with Buff,' which seems incoherent.",
+      "expected_behavior": "The agent should have clearly acknowledged the refill and appointment request without incoherent phrases.",
+      "transcript_evidence": "I can help with Buff.",
+      "timestamp_range": "00:34-00:35",
+      "confidence": 0.9,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.8,
+    "scenario_resolution_score": 0.9,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

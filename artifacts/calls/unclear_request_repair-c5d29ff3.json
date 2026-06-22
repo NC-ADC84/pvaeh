@@ -1,0 +1,122 @@
+{
+  "call_id": "unclear_request_repair-c5d29ff3",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "unclear_request_repair",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\unclear_request_repair-c5d29ff3.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\unclear_request_repair-c5d29ff3.txt",
+  "transcript": {
+    "call_id": "unclear_request_repair-c5d29ff3",
+    "scenario_id": "unclear_request_repair",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5529,
+        "end_ms": 5529,
+        "text": "Hi there, thanks for hanging in on the line with me. How can I help you today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 8017,
+        "end_ms": 8017,
+        "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 9118,
+        "end_ms": 9118,
+        "text": "Uh, hi... I was calling about, um, the thing \u2014 sorry, can you help me with my... appointment? Or, no \u2014 wait.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 29753,
+        "end_ms": 29753,
+        "text": "Sure. What would you like help with for your appointment?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 32179,
+        "end_ms": 32179,
+        "text": "Yeah, it\u2019s... not exactly the appointment. It\u2019s more, um, something with my meds, I think. I just need someone to handle it.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 60198,
+        "end_ms": 60198,
+        "text": "I'll document your request and let our clinic support team know. They will get back to you as soon as they can. To get that started, I need to create a demo patient profile first. Would you like to create one?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "PATIENT",
+        "start_ms": 60339,
+        "end_ms": 60339,
+        "text": "Uh, I guess so, yeah. It\u2019s Casey Lin. I just really need a refill sorted out.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "AGENT",
+        "start_ms": 69828,
+        "end_ms": 69828,
+        "text": "I'll set that up now",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 9,
+        "speaker": "PATIENT",
+        "start_ms": 70124,
+        "end_ms": 70124,
+        "text": "Okay, thanks, bye.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent managed to clarify the patient's vague request but failed to directly address the medication refill issue.",
+  "bugs": [
+    {
+      "bug_id": "unclear_request_repair-01",
+      "category": "refill",
+      "severity": "medium",
+      "observed_behavior": "The agent did not specifically address the patient's request for a medication refill.",
+      "expected_behavior": "The agent should have asked clarifying questions specifically about the medication refill request.",
+      "transcript_evidence": "I'll document your request and let our clinic support team know. They will get back to you as soon as they can.",
+      "timestamp_range": "01:00-01:00",
+      "confidence": 0.9,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.8,
+    "scenario_resolution_score": 0.6,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

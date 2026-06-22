@@ -1,0 +1,60 @@
+{
+  "call_id": "insurance_question-fc31da73",
+  "scenario_id": "insurance_question",
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "PATIENT",
+      "start_ms": 5585,
+      "end_ms": 5585,
+      "text": "Hey there, thanks for calling in. I\u2019m here and listening. What would you like to talk about today?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 2,
+      "speaker": "AGENT",
+      "start_ms": 6970,
+      "end_ms": 6970,
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 3,
+      "speaker": "PATIENT",
+      "start_ms": 8591,
+      "end_ms": 8591,
+      "text": "Hi, I need to check if you take Aetna for a new patient before I book anything.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 4,
+      "speaker": "AGENT",
+      "start_ms": 33212,
+      "end_ms": 33212,
+      "text": "I can help with that. I do not have insurance acceptance details here. I can still help you set up a patient profile or I can document your question for the clinic team to review. They will get back to you as soon as they can.",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 5,
+      "speaker": "PATIENT",
+      "start_ms": 35319,
+      "end_ms": 35319,
+      "text": "Okay, that makes sense. It\u2019s Aetna PPO, and I\u2019m a new patient. Could you send it to the clinic team to confirm, or tell me the best way to verify before I schedule?",
+      "interruption_flag": false,
+      "confidence": null
+    },
+    {
+      "turn_id": 6,
+      "speaker": "AGENT",
+      "start_ms": 60825,
+      "end_ms": 60825,
+      "text": "I'll document that for the clinic team to confirm. I'll connect you to our clinic support team. Please stand on the line. Connecting you to a representative. Please wait. Okay.",
+      "interruption_flag": false,
+      "confidence": null
+    }
+  ]
+}

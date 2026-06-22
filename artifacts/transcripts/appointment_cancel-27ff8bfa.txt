@@ -1,0 +1,11 @@
+# Transcript  call_id=appointment_cancel-27ff8bfa  scenario=appointment_cancel
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.794] PATIENT: Hi there. I’m here with you. What would you like to do today—chat, get help with something, or just talk something through?
+[00:07.803] AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el 2.
+[00:08.104] PATIENT: I’ll hold for an agent, please.
+[00:31.464] AGENT: Understood you want to speak with someone else, but I have the same level of access as the supervisor and can assist with all your needs. If you still want a person, I'll connect you to our clinic support team. Please stay on the line.
+[00:33.643] AGENT: connecting you to a representative. Please wait.
+[00:38.854] AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[00:39.265] PATIENT: Okay, thanks, bye.

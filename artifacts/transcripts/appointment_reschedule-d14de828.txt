@@ -1,0 +1,12 @@
+# Transcript  call_id=appointment_reschedule-d14de828  scenario=appointment_reschedule
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.771] PATIENT: Hi there, you’re on the line with me. What would you like to talk about today?
+[00:06.617] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+[00:07.437] PATIENT: Hey, I need to move an appointment I already have — something came up.
+[00:24.760] AGENT: Sure, I can help with that.
+[00:26.615] PATIENT: It’s Jordan Reyes — I’ve got something next Thursday at 2 PM, and I need to move it to the following week, any afternoon works. I don’t have my calendar in front of me, so I might need you to read a couple options.
+[00:53.826] AGENT: I can help with that. We have openings the following week in the afternoon. Which day works best for you, or would you like me to give you one option at a time?
+[00:54.544] PATIENT: Could you give me one option at a time? And just to be sure, we’re moving the existing Thursday at 2 PM appointment, not creating a new one, right?
+[01:06.283] AGENT: Let me check one afternoon option for the following week. Connecting you to a representative, please wait.

@@ -1,0 +1,7 @@
+# Transcript  call_id=test_schema_gate-e3768348  scenario=appointment_simple
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:00.000] AGENT: Hello, how can I help?
+[00:00.000] PATIENT: Hi, I need to schedule a follow-up.
+[00:00.000] AGENT: I can help with that.

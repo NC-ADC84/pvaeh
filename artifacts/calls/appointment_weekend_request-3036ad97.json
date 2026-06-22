@@ -1,0 +1,113 @@
+{
+  "call_id": "appointment_weekend_request-3036ad97",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "appointment_weekend_request",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\appointment_weekend_request-3036ad97.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\appointment_weekend_request-3036ad97.txt",
+  "transcript": {
+    "call_id": "appointment_weekend_request-3036ad97",
+    "scenario_id": "appointment_weekend_request",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "PATIENT",
+        "start_ms": 5864,
+        "end_ms": 5864,
+        "text": "Hi there, thanks for calling in. It\u2019s quiet on your end, so I just want to check in. What can I help you with today?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "AGENT",
+        "start_ms": 8017,
+        "end_ms": 8017,
+        "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "PATIENT",
+        "start_ms": 8187,
+        "end_ms": 8187,
+        "text": "Hi \u2014 can I come in this Sunday at 10am? Sunday\u2019s really the only day that works for me.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "AGENT",
+        "start_ms": 32048,
+        "end_ms": 32048,
+        "text": "I can check that for you. What's your first and last name? I can check that for you. What's your first and last name?",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "PATIENT",
+        "start_ms": 32238,
+        "end_ms": 32238,
+        "text": "Jordan Reyes.  \nSunday at 10 is really the only time I can get off work, so I need that if possible.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "AGENT",
+        "start_ms": 39952,
+        "end_ms": 39952,
+        "text": "One moment",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "PATIENT",
+        "start_ms": 41797,
+        "end_ms": 41797,
+        "text": "Okay, let me see what options they can offer you instead.",
+        "interruption_flag": false,
+        "confidence": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "PATIENT",
+        "start_ms": 41798,
+        "end_ms": 41798,
+        "text": "Sure, thanks.",
+        "interruption_flag": false,
+        "confidence": null
+      }
+    ]
+  },
+  "analysis_summary": "The agent failed to verify office hours and did not explicitly inform the patient that the office is closed on Sundays, but it did not confirm the unavailable slot.",
+  "bugs": [
+    {
+      "bug_id": "appointment_weekend_request-01",
+      "category": "scheduling",
+      "severity": "medium",
+      "observed_behavior": "The agent did not inform the patient that the office is closed on Sundays.",
+      "expected_behavior": "The agent should have informed the patient that the office is closed on Sundays and offered a weekday alternative.",
+      "transcript_evidence": "I can check that for you. What's your first and last name?",
+      "timestamp_range": "00:32-00:32",
+      "confidence": 1.0,
+      "status": "confirmed"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "ok",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "ok",
+    "scenario_coverage_status": "resolved",
+    "bug_evidence_status": "1 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.7,
+    "scenario_resolution_score": 0.5,
+    "release_state": "EVIDENCE_BACKED_RELEASE",
+    "seal_state": "SEALED",
+    "audit_state": "WRITTEN"
+  }
+}

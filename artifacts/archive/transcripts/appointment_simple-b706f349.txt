@@ -1,0 +1,18 @@
+# Transcript  call_id=appointment_simple-b706f349  scenario=appointment_simple
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.211] PATIENT: Hi there. Welcome in. I’m here
+[00:06.088] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+[00:06.711] PATIENT: Hi, yeah — I’m trying to set up a follow-up appointment with neurology.
+[00:21.770] AGENT: Sure, what day or time of day works best for you?
+[00:22.060] PATIENT: A weekday morning in the next couple of weeks would be great.
+[00:31.019] AGENT: We have weekday mornings open over the next couple of weeks.
+[00:37.303] AGENT: What morning do you prefer?
+[00:37.726] PATIENT: Next Tuesday morning works for me if you have something open then.
+[00:46.927] AGENT: Let me check for Tuesday morning openings.
+[00:55.542] AGENT: We have Tuesday morning availability. I can offer one slot at a time. Would 9 a.m. work for you?
+[00:56.380] PATIENT: 9 a.m. works.
+[01:05.440] AGENT: I'll check that 9 a.m. slot for you. Connecting you to a representative.
+[01:07.313] AGENT: Please wait.
+[01:11.850] AGENT: Hello, you've reached the pretty good AI test line, goodbye.

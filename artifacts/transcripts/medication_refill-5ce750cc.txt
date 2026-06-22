@@ -1,0 +1,12 @@
+# Transcript  call_id=medication_refill-5ce750cc  scenario=medication_refill
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.348] PATIENT: Hi there, thanks for calling. What can I help you with today?
+[00:07.878] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+[00:08.242] PATIENT: Hi, I’m running low on one of my prescriptions and need a refill. I’ve only got about three pills left.
+[00:26.029] AGENT: I'll document your request and let our clinic support team know. They'll get back to you as soon as they can.
+[00:28.312] PATIENT: Okay. Please make sure it’s for levetiracetam and sent to the CVS on Main Street. It’s for Sam Okafor, born November 2, 1971. How soon should I expect to hear back?
+[00:54.466] AGENT: Usually as soon as possible, and at minimum within one business day. I'll also make sure the refill request notes the medication and pharmacy you gave.
+[00:54.566] PATIENT: Thanks. Just to be clear, I’m almost out, so I can’t wait long. I’ll watch for the update. Bye.
+[01:04.815] AGENT: understood.

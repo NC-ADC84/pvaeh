@@ -1,0 +1,40 @@
+{
+  "call_id": "appointment_simple-7c48a308",
+  "caller_e164": "+12195877308",
+  "test_target_e164": "+18054398008",
+  "scenario_id": "appointment_simple",
+  "terminal_state": "completed",
+  "recording_path": "C:\\Users\\andre\\pvaeh\\artifacts\\recordings\\appointment_simple-7c48a308.mp3",
+  "transcript_path": "C:\\Users\\andre\\pvaeh\\artifacts\\transcripts\\appointment_simple-7c48a308.txt",
+  "transcript": {
+    "call_id": "appointment_simple-7c48a308",
+    "scenario_id": "appointment_simple",
+    "turns": []
+  },
+  "analysis_summary": "The agent did not provide any information or assistance in scheduling an appointment.",
+  "bugs": [
+    {
+      "bug_id": "appointment_simple-01",
+      "category": "coherence",
+      "severity": "critical",
+      "observed_behavior": "The agent did not respond or provide any information.",
+      "expected_behavior": "The agent should have engaged with the patient to clarify the appointment need and offer scheduling options.",
+      "transcript_evidence": "",
+      "timestamp_range": "",
+      "confidence": 1.0,
+      "status": "suspected"
+    }
+  ],
+  "verdict": {
+    "conversation_coherence_status": "review",
+    "audio_quality_status": "ok",
+    "transcript_completeness_status": "incomplete",
+    "scenario_coverage_status": "unresolved",
+    "bug_evidence_status": "0 confirmed / 1 candidates",
+    "conversation_coherence_score": 0.0,
+    "scenario_resolution_score": 0.0,
+    "release_state": "BLOCKED",
+    "seal_state": "UNSEALED",
+    "audit_state": "WRITTEN"
+  }
+}

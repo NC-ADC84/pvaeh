@@ -1,0 +1,15 @@
+# Transcript  call_id=appointment_simple-482e8708  scenario=appointment_simple
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.205] PATIENT: Hey there, you’ve got me on the line. What would you like to do today?
+[00:05.910] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para español, oprima el 2.
+[00:06.849] PATIENT: Hi, yeah — I'm trying to set up a follow-up appointment with neurology.
+[00:26.270] AGENT: Sure, I can help with that. Are you looking for a new follow-up visit, or do you already have one in mind?
+[00:28.494] PATIENT: It’s a routine follow-up visit, not one I already have scheduled. A weekday morning in the next couple of weeks would be great if you have something.
+[00:42.928] AGENT: We have openings on weekdays over the next couple of weeks.
+[00:49.782] AGENT: Do you prefer a certain day or would you like the first weekday morning I find?
+[00:50.303] PATIENT: The first weekday morning you have available works for me.
+[01:06.434] AGENT: Let me check the first weekday morning opening for neurology. I'm sorry, but I can't access the scheduling system right now. I can still help by documenting this for the clinic support team.
+[01:12.188] AGENT: They should get back to you as soon as they can.
+[01:14.050] PATIENT: Okay, thanks for checking. Let me share the details you can pass along.

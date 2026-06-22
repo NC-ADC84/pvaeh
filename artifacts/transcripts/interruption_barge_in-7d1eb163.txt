@@ -1,0 +1,23 @@
+# Transcript  call_id=interruption_barge_in-7d1eb163  scenario=interruption_barge_in
+# Speakers: PATIENT = our test bot, AGENT = Pretty Good AI receptionist
+# Timestamps are mm:ss.mmm, call-relative.
+
+[00:05.281] PATIENT: Hi there, thanks for calling in. What can I help you with today?
+[00:07.013] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+[00:07.234] PATIENT: Hi, quick question — what are your hours?
+[00:23.808] AGENT: We're available today. If you need the clinic's exact hours, I can help with that too.
+[00:25.386] PATIENT: Actually, hang on—let me switch gears for a second.
+[00:25.389] PATIENT: Actually, never mind that — can you just book me an appointment?
+[00:41.469] AGENT: Sure, I can help with that. What day or time of day works best for you?
+[00:43.258] PATIENT: Soonest you’ve got, preferably in the morning. I’m kind of in a rush, so whatever is first.
+[00:50.862] AGENT: Let me...
+[00:51.655] PATIENT: Earliest morning you have, even a cancellation is
+[01:05.939] AGENT: Your patient profile has been created successfully, and your date of birth is 7-4-2000 for demo purposes. How may I help you today?
+[01:06.715] PATIENT: I didn’t give a date of birth, so please don’t use a demo one. My name is Morgan Bhatt, and I just need the earliest morning appointment you have.
+[01:33.730] AGENT: I'll sort out the appointment type first, then we can look at the earliest morning slot. I see your last visit was for a general office visit. Would you like to book the same type of appointment today?
+[01:34.701] PATIENT: Yes, a general visit is fine. If you can’t actually book it here, please transfer me to someone who can schedule it.
+[01:43.238] AGENT: Bye.
+[01:58.729] PATIENT: Please book the earliest morning slot you can. If you can’t complete scheduling, transfer me to someone who can.
+[01:59.751] AGENT: I can connect you to our patient support team. However, I'm a pretty good AI and can do many of the things an operator can. Do you want to give me a try?
+[02:04.686] AGENT: Connecting you to a representative. Please wait.
+[02:12.923] AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
