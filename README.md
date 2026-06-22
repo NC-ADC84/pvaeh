@@ -107,6 +107,3 @@ Each carries a persona, a goal, expected agent behavior, and steering notes so t
   `REALTIME_MODEL=gpt-realtime-2`) in `.env`.
 - **Cost:** a full 10-call run is typically a few dollars of Twilio + OpenAI usage.
 
-## Still on you (can't be automated here)
-- The Loom walkthrough (≤5 min) and the screen recording of debugging-with-AI.
-- Submitting the GitHub link + your single `CALLER_E164` on the PGAI form.
